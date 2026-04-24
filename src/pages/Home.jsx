@@ -75,7 +75,7 @@ function Home() {
           
           <div className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8">
             <div className="relative rounded-xl overflow-hidden bg-black text-white p-10 flex flex-col justify-end min-h-[400px]">
-              <img src="/images/Home page/Rectangle 1313.png" alt="Workhub" className="absolute inset-0 w-full h-full object-cover opacity-50" />
+              <img src="/images/Home page/Card.png" alt="Workhub" className="absolute inset-0 w-full h-full object-cover opacity-50" />
               <div className="relative z-10">
                 <h3 className="text-2xl md:text-3xl font-bold mb-4">Workhub office Webflow Webflow Design</h3>
                 <p className="mb-6 text-gray-300 max-w-sm">Euismod faucibus turpis eu gravida mi. Pellentesque et velit aliquam</p>
@@ -85,7 +85,7 @@ function Home() {
             
             <div className="flex flex-col gap-8">
               <div className="relative rounded-xl overflow-hidden bg-black text-white p-8 flex flex-col justify-end h-[280px]">
-                <img src="/images/Home page/Card.png" alt="Unisaas" className="absolute inset-0 w-full h-full object-cover opacity-50" />
+                <img src="/images/Home page/Rectangle 1313.png" alt="Unisaas" className="absolute inset-0 w-full h-full object-cover opacity-50" />
                 <div className="relative z-10">
                   <h3 className="text-xl font-bold mb-2">Unisaas Website Design</h3>
                   <Link to="/work" className="text-yellow font-bold hover:underline">View portfolio &rarr;</Link>
