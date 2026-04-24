@@ -44,7 +44,7 @@ function Pricing() {
         { text: "Assist and Help", active: true },
       ],
       highlight: false,
-      buttonText: "Contact us"
+      buttonText: "Get started"
     },
   ];
 
